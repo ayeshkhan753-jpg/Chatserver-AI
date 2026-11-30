@@ -1,0 +1,6 @@
+{
+  "name": "ChatServe AI",
+  "description": "WhatsApp AI automation platform for restaurants, cafes, bakeries, and cloud kitchens across Pakistan and South Asia. Automate customer support, food orders, and order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,66 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  html[dir="rtl"] body {
+    font-family: "Noto Nastaliq Urdu", "Inter", sans-serif;
+  }
+}
+
+/* Urdu typography rhythm: Nastaliq script needs generous line height and spacing */
+html[dir="rtl"] .urdu-copy,
+html[dir="rtl"] p,
+html[dir="rtl"] li,
+html[dir="rtl"] span,
+html[dir="rtl"] button,
+html[dir="rtl"] input,
+html[dir="rtl"] textarea,
+html[dir="rtl"] label {
+  line-height: 2.05;
+}
+
+html[dir="rtl"] h1,
+html[dir="rtl"] h2,
+html[dir="rtl"] h3,
+html[dir="rtl"] h4 {
+  line-height: 1.75;
+}
+
+/* Keep numbers, prices, and timestamps crisp and aligned in LTR tabular numerals */
+.tabular-nums-ltr {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-variant-numeric: tabular-nums;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+/* Subtle WhatsApp-inspired chat wallpaper pattern */
+.whatsapp-pattern-light {
+  background-color: #efeae2;
+  background-image: radial-gradient(rgba(11, 20, 38, 0.045) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+.whatsapp-pattern-dark {
+  background-color: #0b141a;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
